@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Liquor Awareness — Stay Informed</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Liquor Awareness</h1>
+      <nav aria-label="Main navigation">
+        <ul class="nav">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#facts">Facts</a></li>
+          <li><a href="#tips">Tips</a></li>
+          <li><a href="#resources">Resources</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero container">
+      <div class="hero-inner">
+        <h2>Understand the risks — make informed choices</h2>
+        <p class="lead">Alcohol affects individuals, families and communities. Learn the facts, spot risky behaviour and find support.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#facts">Learn the facts</a>
+          <a class="btn ghost" id="selfCheckBtn">Quick self-check</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <svg width="220" height="220" viewBox="0 0 100 100" class="bottle">
+          <g fill="none" stroke-width="1.5">
+            <rect x="40" y="6" width="20" height="12" rx="2" fill-opacity="0.12" stroke="currentColor"/>
+            <rect x="32" y="18" width="36" height="64" rx="6" fill-opacity="0.08" stroke="currentColor"/>
+            <circle cx="50" cy="64" r="10" fill-opacity="0.06"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <section id="facts" class="container card">
+      <h3>Key facts</h3>
+      <ul class="facts-list">
+        <li><strong>Health:</strong> Long-term heavy drinking increases the risk of liver disease, certain cancers and heart problems.</li>
+        <li><strong>Behavior</strong>: Alcohol impairs judgment and coordination; it contributes to accidents and risky choices.</li>
+        <li><strong>Dependence:</strong> Some people develop dependence — early recognition and support improves outcomes.</li>
+      </ul>
+    </section>
+
+    <section id="tips" class="container card">
+      <h3>Practical tips</h3>
+      <div class="grid">
+        <div>
+          <h4>Set limits</h4>
+          <p>Decide in advance how many drinks you'll have and stick to it.</p>
+        </div>
+        <div>
+          <h4>Alternate</h4>
+          <p>Alternate alcoholic drinks with water or soft drinks to slow intake and stay hydrated.</p>
+        </div>
+        <div>
+          <h4>Watch for signs</h4>
+          <p>Notice if someone keeps needing more alcohol, drinks to cope, or harms relationships — offer help.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="resources" class="container card">
+      <h3>Resources & help</h3>
+      <p>If you or someone you know needs help, reach out to local health services, counselling or support groups.</p>
+      <ul>
+        <li><a href="#" class="external">National helpline (placeholder)</a></li>
+        <li><a href="#" class="external">Find local support groups</a></li>
+      </ul>
+    </section>
+
+    <section id="selfCheck" class="container card hidden" aria-hidden="true">
+      <h3>Quick self-check</h3>
+      <p>Answer a few quick questions to reflect on your drinking. This is not a diagnosis.</p>
+      <form id="quizForm">
+        <label>1) In the past month, how often did you have a drink containing alcohol?
+          <select name="q1">
+            <option value="0">Never</option>
+            <option value="1">Monthly or less</option>
+            <option value="2">2-4 times a month</option>
+            <option value="3">2-3 times a week</option>
+            <option value="4">4+ times a week</option>
+          </select>
+        </label>
+
+        <label>2) How often did you have 6 or more drinks on one occasion?
+          <select name="q2">
+            <option value="0">Never</option>
+            <option value="1">Less than monthly</option>
+            <option value="2">Monthly</option>
+            <option value="3">Weekly</option>
+            <option value="4">Daily or almost daily</option>
+          </select>
+        </label>
+
+        <div class="form-row">
+          <button type="submit" class="btn">See result</button>
+          <button type="button" class="btn ghost" id="closeQuiz">Close</button>
+        </div>
+      </form>
+      <div id="quizResult" class="result" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Liquor Awareness — For information only, not medical advice.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
